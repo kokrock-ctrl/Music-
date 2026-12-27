@@ -1,4 +1,4 @@
-const CACHE_NAME = 'naghma-shell-v5';
+const CACHE_NAME = 'naghma-shell-v6';
 const SHELL_FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', event => {
